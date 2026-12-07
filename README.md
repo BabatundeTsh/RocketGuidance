@@ -389,7 +389,7 @@ See the [LICENSE](LICENSE) file for details.
 
 <div align="center">
 
-**RocketGuidance — Version 1.0.0**
+**RocketGuidance - Version 1.0.0**
 
 Developed by **Babatunde Tsh**
 
