@@ -1,4 +1,3 @@
-# RocketGuidance
 
 <div align="center">
   
