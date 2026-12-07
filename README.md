@@ -12,20 +12,6 @@
 
 </div>
 
-# RocketGuidance
-
-<div align="center">
-
-**Arduino library for dual-axis PID rate stabilization using MPU6050 and servo-controlled canards.**
-
-[![Version](https://img.shields.io/badge/version-1.0.2-blue.svg)](https://github.com/BabatundeTsh/RocketGuidance)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
-[![Author](https://img.shields.io/badge/author-Babatunde%20Tsh-purple.svg)](https://github.com/BabatundeTsh)
-[![Arduino](https://img.shields.io/badge/Arduino-MEGA%20%7C%20ESP32%20%7C%20STM32%20%7C%20RP2040-teal.svg)](https://www.arduino.cc)
-[![Examples](https://img.shields.io/badge/examples-1-brightgreen.svg)](#examples)
-
-</div>
-
 ---
 
 ## Overview
@@ -403,7 +389,7 @@ See the [LICENSE](LICENSE) file for details.
 
 <div align="center">
 
-**RocketGuidance — Version 1.0.2**
+**RocketGuidance — Version 1.0.0**
 
 Developed by **Babatunde Tsh**
 
