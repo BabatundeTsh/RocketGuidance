@@ -1,4 +1,13 @@
 #include "RocketGuidance.h"
+/* ============================ VERSION BANNER ============================ */
+#if defined(ARDUINO_ARCH_AVR)     || defined(ARDUINO_ARCH_ESP32)   || \
+    defined(ARDUINO_ARCH_ESP8266) || defined(ARDUINO_ARCH_SAMD)    || \
+    defined(ARDUINO_ARCH_STM32)   || defined(ARDUINO_ARCH_RP2040)
+  #pragma message("======================================================")
+  #pragma message("  RocketGuidance  v" VERSION_STRING "  by " AU)
+  #pragma message("  Arduino library for RocketGuidance")
+  #pragma message("======================================================")
+#endif
 
 RocketGuidance::RocketGuidance() {}
 
