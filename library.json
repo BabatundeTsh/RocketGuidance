@@ -1,0 +1,49 @@
+
+{
+  "name": "RocketGuidance",
+  "version": "1.0.0",
+  "description": "A dual-axis PID attitude controller that stabilizes a model rocket using an MPU6050 IMU and canard servos.",
+  "keywords": [
+    "arduino",
+    "rocket",
+    "rocket-guidance",
+    "attitude-control",
+    "PID",
+    "MPU6050",
+    "IMU",
+    "gyroscope",
+    "pitch-control",
+    "yaw-control",
+    "canard",
+    "servo",
+    "rate-damping",
+    "stabilization"
+  ],
+  "authors": [
+    {
+      "name": "Babatunde Tsh",
+      "email": "Babatunadg@gmail.com",
+      "maintainer": true
+    }
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/BabatundeTsh/RocketGuidance.git"
+  },
+  "homepage": "https://github.com/BabatundeTsh/RocketGuidance",
+  "frameworks": [
+    "arduino"
+  ],
+  "platforms": "*",
+  "headers": [
+    "RocketGuidance.h"
+  ],
+  "dependencies": [
+    {
+      "name": "Adafruit MPU6050"
+    },
+    {
+      "name": "Adafruit Unified Sensor"
+    }
+  ]
+}
