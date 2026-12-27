@@ -129,7 +129,7 @@ If your sensor is mounted differently, the axis mapping in the IMU interface mus
    - Adafruit Unified Sensor
 5. Open:
 
-   `File → Examples → RocketGuidance → RocketGuidanceExample`
+   `File → Examples → RocketGuidance → RocketGuidance`
 
 ### PlatformIO
 
@@ -351,7 +351,7 @@ Actual performance depends on vehicle dynamics, actuator characteristics, sensor
 The library includes an Arduino example:
 
 ```text
-File → Examples → RocketGuidance → RocketGuidanceExample
+File → Examples → RocketGuidance → RocketGuidance
 ```
 
 ---
